@@ -1,1 +1,3 @@
-Welcome to the dimit wiki!
+QQ讨论组: 527645454
+
+- 讨论功能特性是否必要，把大多数的需求合并到master。
